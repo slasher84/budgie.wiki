@@ -1,5 +1,3 @@
-# Budgie Wiki
-
 This is very much a work in progress.
 
 ## FAQ
