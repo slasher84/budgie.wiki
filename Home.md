@@ -19,4 +19,8 @@ This is very much a work in progress.
 
 ### **I run DCS World as Admin and Budgie wont work**
 
-&emsp; If you run DCS World as Admin for whatever reason, you also need to run Budgie as Admin.
+&emsp; If you run DCS World as Admin for whatever reason, you also need to run Budgie as Admin. I advise against this as I don't know why you'd run DCS as admin, this is particularly dangerous if you comment stuff out in MissionScripting.lua and run random missions you downloaded on the internet.
+
+### **Should I disable my anti-virus or make change to my Firewall?**
+
+&emsp; No, absolutely not. You may need to exempt parts of DCS World from your anti-virus due to recently reported false positives. I recommend against doing so for Budgie/TimeFix.dll and request you advise through github or discord of anti-virus issues. If you're in doubt as to the safety of running this software on your system - don't.
