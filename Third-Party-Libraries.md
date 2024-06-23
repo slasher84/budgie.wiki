@@ -1,6 +1,6 @@
 ## Budgie.exe and FakeTime.dll use the following libraries
 
-nlohmann::json (https://github.com/nlohmann/json)
+### nlohmann::json (https://github.com/nlohmann/json)
 
 MIT License 
 
@@ -25,7 +25,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-Microsoft Detours (https://github.com/microsoft/Detours)
+### Microsoft Detours (https://github.com/microsoft/Detours)
 
 Copyright (c) Microsoft Corporation.
 
