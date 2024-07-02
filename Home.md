@@ -12,7 +12,7 @@ No, this approach was abandoned pretty much as the first Steam user appeared, if
 
 ### **Is Source Code going to be released?**
 
-It’s under consideration, if an official fix arrives it will likely happen immediately. If you’re not comfortable using Budgie - don’t.
+Decision reached, no announcement at this time. If you’re not comfortable using Budgie - don’t.
 
 ### **How Does Budgie work?**
 
